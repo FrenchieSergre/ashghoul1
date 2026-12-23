@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "RRR",
+  "RER",
+  "RRR"
+ ],
+ "key": {
+  "R": {
+   "item": "minecraft:rotten_flesh"
+  },
+  "E": {
+   "item": "minecraft:fermented_spider_eye"
+  }
+ },
+ "result": {
+  "item": "ashghoul:ash_seed"
+ }
+}

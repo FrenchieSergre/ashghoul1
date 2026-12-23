@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "BI",
+  "BI",
+  "S "
+ ],
+ "key": {
+  "B": {
+   "item": "minecraft:bone_block"
+  },
+  "I": {
+   "item": "minecraft:iron_ingot"
+  },
+  "S": {
+   "item": "minecraft:stick"
+  }
+ },
+ "result": {
+  "item": "ashghoul:cleaver"
+ }
+}
